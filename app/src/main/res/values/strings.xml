@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Fitness Tracker</string>
+    <string name="steps_format">%1$d / 10,000</string>
+    <string name="calories_format">%1$d / 2000</string>
+    <string name="duration_format">%1$d / 60 min</string>
+    <string name="workout_details_format">%1$d min • %2$d cal • %3$d steps</string>
+    <string name="no_workouts_logged">No workouts logged yet.\nTap + to add your first workout!</string>
+    <string name="workout_added_success">Workout added successfully!</string>
+    <string name="workout_added_failed">Failed to add workout</string>
+    <string name="fill_required_fields">Please fill required fields</string>
+    <string name="invalid_number_format">Invalid number format</string>
+    <string name="total_calories_format">Total: %1$d cal</string>
+    <string name="avg_calories_format">Daily Avg: %1$d cal</string>
+</resources>
