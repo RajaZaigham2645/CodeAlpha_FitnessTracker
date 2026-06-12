@@ -36,7 +36,7 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/RajaZaigham2645/CodeAlpha_FitnessTracker.git
+git clone https://github.com/RajaZaigham2645/FitnessTrackerApp.git
 Open the project in Android Studio.
 Sync Gradle files.
 Build and run the application on an Android device or emulator.
